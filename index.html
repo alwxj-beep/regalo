@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>💜 Bienvenida 💜</title>
+
+  <style>
+    body {
+      background: linear-gradient(#4b1c6b, #8e44ad);
+      color: white;
+      font-family: Arial;
+      text-align: center;
+      height: 100vh;
+      margin: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.1);
+      padding: 30px;
+      border-radius: 15px;
+      width: 90%;
+      max-width: 400px;
+    }
+
+    input {
+      padding: 10px;
+      width: 80%;
+      border-radius: 8px;
+      border: none;
+      margin-top: 10px;
+    }
+
+    button {
+      margin-top: 15px;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 8px;
+      background: #e1bee7;
+      color: #4b1c6b;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #f3e5f5;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="card">
+    <h2>💜 Bienvenida 💜</h2>
+    <p>Solo una persona especial puede entrar</p>
+
+    <p>¿Cómo te llamas?</p>
+    <input type="text" id="respuesta">
+
+    <br>
+    <button onclick="entrar()">Entrar</button>
+
+    <p id="mensaje"></p>
+  </div>
+
+  <script>
+    function entrar() {
+      const r = document.getElementById("respuesta").value.toLowerCase();
+      const mensaje = document.getElementById("mensaje");
+
+      if (r === "stephanie") {
+        document.body.innerHTML = "<h1>💜 Bienvenida, mi amor 💜</h1><p>Pronto verás algo especial…</p>";
+      } else {
+        mensaje.innerHTML = "❌ Respuesta incorrecta";
+      }
+    }
+  </script>
+
+</body>
+</html>
